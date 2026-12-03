@@ -1,0 +1,22 @@
+# Lab 19 - chạy local trên Windows với GPU NVIDIA (Python 3.11)
+# Cài: .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# PyTorch bản CUDA 11.8
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+
+# Cùng phiên bản với ô %pip trong notebook
+ultralytics==8.4.171
+
+# Thư viện notebook import trực tiếp
+numpy
+opencv-python
+matplotlib
+PyYAML
+ipython
+
+# Chạy và xuất notebook
+jupyterlab
+ipykernel
+nbconvert
